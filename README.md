@@ -1,7 +1,12 @@
 # pc-arch-dotfiles
-Kind of realised I need a backup of my linux system, due to custom cosmetics and configs, hence git.
+Dotfiles repo to store system configuration settings and other useful files to streamline recovery & installs. With the aim of being able to recovery most of my Arch system setting, packages,... on a new device.
 
-Goal of this is to have:
+## Specific goals:
+- start using git issues
+- check files automatically for any potential leaks before commiting.
+
+
+## Broad goals of this is to have:
 - backups of main .configs (waybar, hyprland, vim, terminal,...)
 - list of AUR and other packages installed aswell as version for easy replication
 
